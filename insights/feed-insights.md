@@ -13,6 +13,12 @@
 
 ---
 
+<!-- ===== proposed 2026-11-16 (from 25 new article(s)) ===== -->
+## Proposed 2026-11-16
+
+Handoff saved to `/Users/adamperlis/Claude-handoffs/2026-11-16/session-ff1897f4.md`.
+
+
 <!-- ===== proposed 2026-11-09 (from 25 new article(s)) ===== -->
 ## Proposed 2026-11-09
 
