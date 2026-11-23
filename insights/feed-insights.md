@@ -13,6 +13,34 @@
 
 ---
 
+<!-- ===== proposed 2026-11-23 (from 25 new article(s)) ===== -->
+## Proposed 2026-11-23
+
+#### Mention vs. Recommendation: AI Presence ≠ AI Endorsement
+
+- **A brand can appear in 97.5% of AI answers while receiving zero actual recommendations — mention rate and recommendation rate are distinct metrics that must be tracked separately**
+  - Foundation Labs ran 21 prompts twice across 5 AI engines for ClickUp; the brand was named in 97.5% of answers but recommended in 0%. It appeared as a comparison point, dismissed option, or background reference — never chosen. The existing "ghost citations" insight covers URL-cited-without-brand-mention; this is the inverse failure: brand mentioned but framed neutrally or negatively. Audit: for top commercial queries, track not just whether your brand appears but whether it appears *as the answer* vs. the also-ran — these have opposite business outcomes.
+  - _Source: Foundation Marketing (The Lab Vol. 313), 2026-10-12 — https://foundationinc.co/lab/vol-313_
+
+#### AI Brand Recommendations Are Temporally Volatile, Not Stable Positions
+
+- **79% of brand-query combinations showed at least one change in recommended brands across 4 weekly tests — AI recommendations are dynamic signals, not positions to defend once won**
+  - Envoyra study: 2,720 answers across ChatGPT, Claude, Gemini, Perplexity over 4 weeks. The existing engine-specific citation fingerprints insight documents cross-engine divergence; this adds the temporal axis: even within a single engine, recommendations shift week to week. Implies "wins" are ephemeral without continuous fresh signals. Minimum viable tracking cadence is weekly for competitive categories, not monthly. One-time audits report a snapshot of a moving target.
+  - _Source: Search Engine Land (Envoyra study), 2026-10-22 — https://searchengineland.com/ai-brand-recommendations-vary-platform-week-497967_
+
+#### AI Overviews Are Displacing the Local Map Pack
+
+- **AI Overviews now appear above or instead of the traditional 3-pack for local queries — map pack presence no longer guarantees visibility to AI-using local searchers**
+  - A distinct displacement pattern from AI Overviews' impact on organic blue links. For local businesses, the 3-pack was the primary visibility lever; AI Overviews now overlay or replace it on affected queries. Local strategy needs an AI Overview layer: ensure locally-oriented pages have extractable content (hours, services, specific location attributes), keep Google Business Profile complete (it feeds AI Overview answers for local queries), and monitor which local queries trigger an Overview vs. a traditional pack.
+  - _Source: Semrush blog, 2026-11-17 — https://www.semrush.com/blog/ai-overviews-are-taking-over-the-map-pack/_
+
+#### AI Visibility Drops: Market Benchmark Comparison Is the Attribution Method
+
+- **When AI-referred traffic or citation rate drops, compare it against an industry-wide benchmark for the same period — a market-wide drop signals engine behavior change; a brand-specific drop signals your content or site**
+  - Without a benchmark, teams waste effort fixing content when the engine simply shifted its citation patterns. Practical: track a fixed panel of competitor brands alongside your own in your AI monitoring setup. If all brands in the category drop simultaneously, the signal is engine-level, not brand-level, and no on-site fix will recover it. Complements the AI citation tracking statistical rigor insight (run repeated queries, calculate confidence intervals) with the diagnostic step *before* attributing cause.
+  - _Source: HubSpot Marketing blog, 2026-11-20 — https://blog.hubspot.com/marketing/ai-search-volatility_
+
+
 <!-- ===== proposed 2026-11-16 (from 25 new article(s)) ===== -->
 ## Proposed 2026-11-16
 
