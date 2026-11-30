@@ -13,6 +13,46 @@
 
 ---
 
+<!-- ===== proposed 2026-11-30 (from 25 new article(s)) ===== -->
+## Proposed 2026-11-30
+
+#### AI Overviews: Citation–Rank Decoupling Is Accelerating
+
+- **Fewer than 40% of pages cited in Google AI Overviews rank in the top 10 for the same query — down from roughly 50% in a July 2025 study — making first-page ranking an unreliable proxy for AI Overview inclusion**
+  - Ranking alone is insufficient; content needs trust/authority signals, topical breadth, and extractable structure independently of its position. The existing skill's "classic SEO still applies for Google" principle remains true as a floor, not a ceiling.
+  - _Source: Search Engine Land (citing Ahrefs March 2026 review), 2026-11-23 — https://searchengineland.com/ai-overviews-content-adapt-502641_
+
+#### Engine-Specific UGC/Social Citation Directions Are Counter-Moving
+
+- **Social media and UGC citations grew 52% on Google's AI platforms (AI Overviews + AI Mode) while falling 44% on ChatGPT simultaneously — the same channel is rising on one engine and declining on another**
+  - Extends the engine-specific citation fingerprints insight with a concrete directional split. Before allocating budget to UGC/social as an AI citation channel, determine which engine your audience actually uses — the same effort has opposite ROI depending on the target.
+  - _Source: Semrush blog, 2026-11-23 — https://www.semrush.com/blog/ai-citations-social-media-ugc/_
+
+#### AI Model Releases Shift Citation Denominators, Creating False Visibility Signals
+
+- **When an AI engine ships a model update, the number of citations it includes per answer often changes — citation counts can surge or crash overnight with zero change to your content, purely because the denominator shifted**
+  - Kevin Indig analysis of 210M prompt runs, 1.7B citations, 657M brand mentions (ChatGPT, Gemini, Perplexity): baselines shift overnight on model releases; no causal relationship between citation counts and referral traffic was found. Practical: annotate citation tracking dashboards with AI model release dates exactly as SEOs annotate algorithm updates. A citation spike on the same week a model updated is engine behavior, not your content working.
+  - _Source: Search Engine Land (Kevin Indig/Growth Memo), 2026-11-25 — https://searchengineland.com/ai-model-changes-illusion-visibility-gains-502897_
+
+#### Google Is Serving Manipulated Results to Known Rank Tracking Crawlers
+
+- **Ahrefs and Semrush have both confirmed that 5–20% of search results Google serves to known crawler patterns are fake or manipulated — third-party rank tracking reports contain a portion of fabricated data**
+  - Treat third-party rank trackers as directional, not precise. Use Google Search Console as the authoritative source for ranking and impression data when reporting to stakeholders. Flag any rank tracking data from Sept–Nov 2026 as potentially affected.
+  - _Source: Ahrefs blog, 2026-10-22 — https://ahrefs.com/blog/serp-data-update/; Foundation Marketing (The Lab Vol. 316), 2026-11-02 — https://foundationinc.co/lab/vol-316_
+
+#### AI Visibility Tracking: Prompt Set Design Is the Input Quality Problem
+
+- **The IAB's AI visibility framework identifies synthetic prompts, fewer than 50 queries, and no intent refresh cycle as the most common measurement failures — bad prompt design produces data that looks rigorous but measures the wrong thing**
+  - Extends the existing "AI Citation Tracking Requires Statistical Rigor" insight (which covers repeated runs and confidence intervals) with the input quality dimension. Key design criteria: prompts must be grounded in real consumer search data, span informational/commercial/transactional intents, and be reviewed regularly for intent drift. 50 queries is "exploratory"; 150+ for defensible reporting to stakeholders.
+  - _Source: Search Engine Land, 2026-11-24 — https://searchengineland.com/ai-visibility-tool-renewal-questions-502701_
+
+#### LLM Referral Traffic Converts 61% Higher Than Paid Search
+
+- **Organic referral traffic from ChatGPT, Perplexity, and Gemini converted at a 61% premium over paid search in one agency's multi-client GA4 analysis — AI-briefed visitors arrive pre-qualified for a specific decision**
+  - Gives a concrete number to the existing "AI-referred traffic converts higher despite lower volume" principle. For budget allocation conversations, AEO investment should be benchmarked against paid search CAC, not organic traffic volume. Caveat: single-agency dataset, moderate trust; treat as directional until replicated.
+  - _Source: Search Engine Land, 2026-11-24 — https://searchengineland.com/google-ai-mode-ai-overviews-ad-clicks-value-502778_
+
+
 <!-- ===== proposed 2026-11-23 (from 25 new article(s)) ===== -->
 ## Proposed 2026-11-23
 
