@@ -13,6 +13,46 @@
 
 ---
 
+<!-- ===== proposed 2026-12-07 (from 25 new article(s)) ===== -->
+## Proposed 2026-12-07
+
+#### AI Search Traffic Industry Benchmarks
+
+- **The median U.S. site receives 2.27 AI search visits per 100 organic visits — a concrete baseline for evaluating AEO investment and benchmarking performance against peers**
+  - 1,000-site study across 20 industries: AI visits range from under 1% of organic in some sectors to over 5% in tech/software. News/media sites — which supply AI retrieval content — receive proportionally *less* AI traffic than tech/SaaS sites that attract AI-native buyers. Use 2.27% as the stakeholder benchmark: a site below it has a measurement story; above it, an amplification story. The gap between AI and organic is still massive, but sector benchmarks are more useful than the aggregate.
+  - _Source: Search Engine Land, 2026-11-30 — https://searchengineland.com/ai-search-traffic-by-industry-502977_
+
+#### ChatGPT Business Hub: Claim Your Listing
+
+- **ChatGPT launched Business Hub — companies can now claim their listing, manage business information, and view ChatGPT engagement data directly, analogous to Google Business Profile**
+  - A new platform-specific action item with no equivalent in the current playbook: claim and complete the ChatGPT Business Hub listing before any other ChatGPT optimization. Accurate first-party data in the Hub reduces AI false-description risk and provides a correction channel. Add this to the Step 0 branded audit checklist alongside manual prompting and GSC AI performance review.
+  - _Source: Semrush (YouTube Short), 2026-11-11 — https://www.youtube.com/shorts/XE45v0-fthk_
+
+#### ChatGPT Ads Are Architecturally Separate from Organic Answers
+
+- **OpenAI confirmed ads "run on separate systems from our chat model" and don't influence ChatGPT's answers — and paid-tier subscribers (Plus, Pro, Business, Enterprise) see no ads at all**
+  - A client deploying ChatGPT ads before fixing organic AI visibility is running ads underneath an answer that may recommend a competitor. Fix what AI says about the brand first (Step 0 branded audit, entity correction); then paid amplification can layer on top. For B2B SaaS, most decision-makers on paid plans won't see ads — organic presence is the only lever that reaches them.
+  - _Source: Search Engine Land, 2026-12-03 — https://searchengineland.com/before-chatgpt-ads-fix-what-ai-says-about-you-503529_
+
+#### Bing Webmaster Tools Now Shows AI Visibility by Topic Cluster
+
+- **Bing Webmaster Tools' Topics Portfolio beta groups AI grounding queries into thematic clusters, showing topic-level citation volume, competitive density, and top opportunity queries for Copilot and Bing AI answers**
+  - A second native measurement tool alongside GSC's AI performance report, covering Microsoft's AI surfaces. Use it to identify which thematic areas the site is cited in vs. which are high-volume and lightly competed. Add Bing Topics Portfolio to the Step 1 measurement setup for any site targeting B2B buyers on Windows/Edge (heavy Copilot usage); "Top Opportunity Queries" per topic is a ready-made content gap list.
+  - _Source: Search Engine Land, 2026-10-13 — https://searchengineland.com/bing-webmaster-tools-ai-performance-report-new-topics-portfolio-495584_
+
+#### AI Agents Completing Transactions Extends Agent Readiness Beyond Crawlability
+
+- **AI agents are now completing full buyer journeys — discovery, comparison, and purchase — in single sessions, requiring sites to support agent-driven transactional tasks, not just AI crawlability**
+  - The ARO framework covers whether agents can read and understand a site. AAO ("assistive agent optimization") extends the question: can an agent complete the most common buyer action — pricing lookup, feature comparison, trial signup — without a human handoff? Practical test: run a real agent through the buying path end to end. Any step requiring human intervention is a gap a competitor with a more machine-friendly transaction surface will exploit.
+  - _Source: Search Engine Land, 2026-12-01 — https://searchengineland.com/ai-agents-are-expanding-seos-role-from-discovery-to-purchase-503124_
+
+#### Contradictions to review
+
+- **Gaetano DiNardi (B2B marketing practitioner) argues Reddit is "overhyped for niche B2B," directly pushing back against blanket Reddit-first recommendations**
+  - The 57M-citation core study documents Reddit as the top citation channel overall (20.8%) and during unbranded discovery. DiNardi's objection applies specifically to *niche B2B* categories where target buyers are absent from Reddit and conversation volume is thin. The two positions are probably both correct for different verticals: Reddit is powerful for consumer, developer, and horizontal SaaS; its value diminishes in specialized B2B where buyers live on LinkedIn or in private Slack groups. Verify subreddit activity and buyer presence *before* recommending Reddit as a channel in a specific B2B vertical.
+  - _Source: Ross Simmonds Show (Gaetano DiNardi interview), 2026-10-09 — https://www.youtube.com/watch?v=E9HIAMct9qY_
+
+
 <!-- ===== proposed 2026-11-30 (from 25 new article(s)) ===== -->
 ## Proposed 2026-11-30
 
@@ -79,12 +119,6 @@
 - **When AI-referred traffic or citation rate drops, compare it against an industry-wide benchmark for the same period — a market-wide drop signals engine behavior change; a brand-specific drop signals your content or site**
   - Without a benchmark, teams waste effort fixing content when the engine simply shifted its citation patterns. Practical: track a fixed panel of competitor brands alongside your own in your AI monitoring setup. If all brands in the category drop simultaneously, the signal is engine-level, not brand-level, and no on-site fix will recover it. Complements the AI citation tracking statistical rigor insight (run repeated queries, calculate confidence intervals) with the diagnostic step *before* attributing cause.
   - _Source: HubSpot Marketing blog, 2026-11-20 — https://blog.hubspot.com/marketing/ai-search-volatility_
-
-
-<!-- ===== proposed 2026-11-16 (from 25 new article(s)) ===== -->
-## Proposed 2026-11-16
-
-Handoff saved to `/Users/adamperlis/Claude-handoffs/2026-11-16/session-ff1897f4.md`.
 
 
 <!-- ===== proposed 2026-11-09 (from 25 new article(s)) ===== -->
