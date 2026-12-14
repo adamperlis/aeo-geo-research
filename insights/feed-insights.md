@@ -13,6 +13,46 @@
 
 ---
 
+<!-- ===== proposed 2026-12-14 (from 25 new article(s)) ===== -->
+## Proposed 2026-12-14
+
+#### Reddit/ChatGPT Citation Floor Has Collapsed
+
+- **Reddit's share of ChatGPT citations fell from 6.8% in May 2026 to 0.7% in October — a ~90% drop in a single week — making Reddit a negligible ChatGPT citation channel as of late 2026**
+  - ChatTrak study (2.3M answers, 14.4M citations, nightly tracking across ChatGPT/AI Overviews/AI Mode/Gemini/Copilot/Perplexity over one year): updates the April 2026 Ahrefs finding of 1.93%. Reddit was actually higher in mid-2026, then collapsed. Treat Reddit as an *influence* play for ChatGPT with near-zero citation upside — the existing insight's framing of "rarely cited" should now read "almost never cited." Reddit strategy for ChatGPT visibility is now primarily about shaping training signal and query-time grounding, not earning citations.
+  - _Source: Search Engine Land (ChatTrak agency data), 2026-12-08 — https://searchengineland.com/tracking-ai-answers-year-unexpected-findings-503814_
+
+#### Cross-Engine Brand Consistency Decouples From Source Diversity
+
+- **The same brands surface reliably across ChatGPT, Gemini, Perplexity, and AI Mode even when each engine cites completely different URLs — entity authority is the stable signal; individual citations are the volatile mechanism**
+  - ChatTrak year-long dataset: aggregate brand mention *rate* is stable across prompt sets even though which sources get cited per engine diverges significantly. Implication: entity-building work (consistent third-party mentions, strong Organization schema, `sameAs` links) produces durable multi-engine presence; individual citation URLs are largely outside your control. Measure brand *mention rate* across a fixed prompt panel, not URL citation share, as the primary KPI for cross-engine presence.
+  - _Source: Search Engine Land (ChatTrak agency data), 2026-12-08 — https://searchengineland.com/tracking-ai-answers-year-unexpected-findings-503814_
+
+#### Canonical Tag Is the Specific URL AI Overviews and AI Mode Can Cite
+
+- **Google uses its selected canonical as the page it evaluates *and* the page it can cite in AI Overviews and AI Mode — a wrong or missing canonical can lock a stale URL into AI citations you cannot see in Search Console**
+  - Previously, canonical errors were a classic-SEO duplicate-content issue. The AEO extension: if your canonical points to an outdated URL, that stale version is what AI Overviews surface, and fixing the content on the preferred URL won't change AI behavior until Google resolves the canonical. Edge networks have also started acting on canonical tags directly, creating a parallel pathway for stale-copy surfacing. Add canonical verification to Step 1 technical audit with explicit AEO framing: check that `<link rel="canonical">` on every post/page resolves to the current, correct URL.
+  - _Source: Search Engine Land, 2026-10-16 — https://searchengineland.com/canonicalization-seo-448161_
+
+#### Dedicated Per-Use-Case Feature Pages Are the Top First-Party AI Citation Asset During SaaS Evaluation
+
+- **SaaS product feature pages built around individual use cases (not one monolithic "Solutions" page) are "among the most cited sources in AI search during product evaluation" — AI draws on them to explain what a product is, who it's for, and how it solves a specific problem**
+  - Extends the existing "docs beat blog content for developer SaaS" insight into feature/use-case pages specifically. The failure pattern: a single "Product" or "Solutions" page with a generic title covers all features, leaving AI with nothing specific to cite for per-feature queries. Each meaningful use case the product serves should have its own dedicated, well-structured URL with extractable H2/H3 sections, a clear opener defining the problem solved, and accurate metadata. Apply the same extractability standards as the FSA Structure lens.
+  - _Source: Search Engine Land, 2026-12-10 — https://searchengineland.com/saas-feature-page-seo-ai-search-504079_
+
+#### AI-Generated-Looking Content Holds Only 10% of #1 Google Positions
+
+- **In a Semrush study of ranking content, pages algorithmically classified as AI-written occupied only 10% of #1 positions — statistically underrepresented relative to their overall volume**
+  - Moderate trust: Semrush vendor study; correlation ≠ causation (low-quality pages may also look AI-written). The durable principle: AI-generated text that lacks genuine expertise, firsthand experience, or original perspective underperforms, consistent with Google's "non-commodity content" guidance. The finding is not "AI is penalized" but "content without a real point of view doesn't rank #1 regardless of how it was produced." Applies at AEO audits: pages written by AI without expert editing are unlikely to become AI Overview citation targets.
+  - _Source: Semrush blog, 2026-12-01 — https://www.semrush.com/blog/can-search-engines-detect-ai-content/_
+
+#### Contradictions to review
+
+- **ChatTrak's aggregate stability finding appears to contradict Envoyra's weekly volatility finding — both are likely true but measuring different things**
+  - Envoyra (Nov 2026, 2,720 answers over 4 weeks): 79% of brand-query combinations showed at least one changed recommendation. ChatTrak (Dec 2026, 2.3M answers over one year): aggregate brand visibility rates remain remarkably stable across a fixed prompt panel. These measure different quantities — Envoyra measures whether *any single answer changes* (nearly always yes), ChatTrak measures the *average rate* at which a brand is mentioned (which can be stable even when individual answers vary). Before advising on measurement cadence, clarify which question the client is asking: "did AI mention us differently this week" (always fluctuates) vs. "are we typically mentioned in X% of relevant prompts" (stable). Do not cite either as contradicting the other without this framing.
+  - _Source: ChatTrak/Search Engine Land, 2026-12-08 vs. Envoyra/Search Engine Land, 2026-10-22_
+
+
 <!-- ===== proposed 2026-12-07 (from 25 new article(s)) ===== -->
 ## Proposed 2026-12-07
 
