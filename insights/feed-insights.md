@@ -13,6 +13,40 @@
 
 ---
 
+<!-- ===== proposed 2026-12-28 (from 25 new article(s)) ===== -->
+## Proposed 2026-12-28
+
+#### Citation Churn: Page-Type Mix Is the Real Story Behind Citation Drops
+
+- **When ChatGPT drops citations to your blog, check your product pages first — ChatGPT's summer 2026 shift moved brand-tied citations from ~20% product pages to ~40% product pages in weeks, with minimal change in brand mention rate**
+  - Kevin Indig's "citation churn" framing: engines swap *which pages* they cite without necessarily changing *how often they name the brand*. A blog citation drop may mean the engine shifted to your product pages, not that you've lost AEO ground. Add page-type breakdown to citation tracking (product, blog, docs, pricing) so churn isn't misattributed to content failure. When a client's blog citations fall, pull their product pages before changing anything.
+  - _Source: Growth Memo (Kevin Indig), 2026-12-21 — https://www.growth-memo.com/p/citation-churn_
+
+#### ChatGPT Traffic Volume Reality Against Google Organic Baseline
+
+- **ChatGPT drove 0.62% as many sessions as Google organic over 12 months (145M sessions, 100 sites) — and despite a 4.6× higher conversion rate, Google organic still delivered 27× more total conversions; ChatGPT referral growth stalled in August 2025**
+  - Extends the existing "LLM traffic converts higher" insight with a Google organic denominator, not just paid search. The practical implication: ChatGPT AEO is a conversion-quality and future-hedge play, not a volume play — Google AI Overviews and AI Mode drive today's AI-influenced traffic at scale. Use the 27× total conversion gap as the stakeholder framing for resource allocation between classic SEO and LLM-specific AEO.
+  - _Source: Search Engine Land (Marie Haynes, 100-site GA4 analysis), 2026-10-21 — https://searchengineland.com/chatgpt-sends-less-than-googles-traffic-497705_
+
+#### About Page as Top First-Party AI Citation Surface
+
+- **In GEO content gap analysis, the About page is frequently the most-cited single first-party page in AI answers — it anchors entity understanding the way a Wikipedia entry does for brand identity**
+  - AI engines use the About page as the primary first-party anchor for brand entity recognition: it defines what the brand is, who it's for, and what distinguishes it. Audit it against the FSA Structure lens (extractable opener, clear definition, who it serves, differentiation), treat it as a schema-rich entity declaration with `sameAs` links and consistent Organization markup, and ensure it's publicly crawlable. It is not marketing copy — it is the brand's machine-readable entity statement.
+  - _Source: Semrush / Dan Shure GEO content planning video, 2026-12-03 — https://www.youtube.com/watch?v=Jkv2czv45Qs (moderate trust — single practitioner observation)_
+
+#### Google "Favorites" Creates a Direct Follow Relationship Inside Search
+
+- **Google's December 2026 update added a "Favorites" feature letting users follow trusted sources — followed sources surface preferentially in that user's search experience, creating a subscription-like loyalty channel inside Google**
+  - A new signal type distinct from rankings and citations: direct user affinity. For publishing brands, earning follows may become strategically important alongside earning links and AI citations. Add "Google Favorites follows" as a measurement objective in the Step 1 GSC setup. Practically, this rewards the same things that drive newsletter subscribers: a consistent editorial identity, reliable topic focus, and brand clarity. Verify exact GSC reporting surface once rolled out more broadly.
+  - _Source: Search Engine Land, 2026-12-23 — https://searchengineland.com/ai-search-trends-shape-seo-504887_
+
+#### Contradictions to review
+
+- **HubSpot advocates "content chunking" as a positive AEO technique, while Google's official guide explicitly lists "chunking content into tiny pieces" under what NOT to do for AI features**
+  - HubSpot defines chunking as "structuring a body of text into self-contained units that make sense if separated from the rest of the document" — which may be describing FSA-style extractability under a different name. Google warns against artificially fragmenting content. Likely resolution: self-contained sections with extractable meaning = good (what the core already recommends as "Structure"); chopping content into unnaturally disconnected fragments = what Google warns against. Until definitional alignment is clearer, use "extractable structure" rather than "chunking" when advising clients to avoid false contradiction with Google guidance.
+  - _Source: HubSpot Marketing blog, 2026-12-21 — https://blog.hubspot.com/marketing/chunking-in-ai vs. Google's official AI optimization guide_
+
+
 <!-- ===== proposed 2026-12-21 (from 25 new article(s)) ===== -->
 ## Proposed 2026-12-21
 
